@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+Videos
+runs
+yolo26s.pt
+output_video1.mp4
+output_video2.mp4
+
+Output
